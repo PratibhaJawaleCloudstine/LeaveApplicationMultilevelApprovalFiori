@@ -1,0 +1,107 @@
+{
+    "_version": "1.76.0",
+    "sap.app": {
+        "id": "leaveapplicationnsp.leaveapplicationmodule",
+        "type": "application",
+        "i18n": {
+            "bundleUrl": "i18n/i18n.properties",
+            "supportedLocales": [
+                ""
+            ]
+        },
+        "applicationVersion": {
+            "version": "0.0.1"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "resources": "resources.json",
+        "sourceTemplate": {
+            "id": "@sap/generator-fiori:basic",
+            "version": "1.19.5",
+            "toolsId": "5e102d62-70c2-4431-b0d1-d43f689bd57f"
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "flexEnabled": false,
+        "dependencies": {
+            "minUI5Version": "1.142.1",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {}
+            }
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "leaveapplicationnsp.leaveapplicationmodule.i18n.i18n",
+                    "supportedLocales": [
+                        ""
+                    ]
+                }
+            }
+        },
+        "resources": {
+            "css": [
+                {
+                    "uri": "css/style.css"
+                }
+            ]
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "controlAggregation": "pages",
+                "controlId": "app",
+                "transition": "slide",
+                "type": "View",
+                "viewType": "XML",
+                "path": "leaveapplicationnsp.leaveapplicationmodule.view",
+                "async": true,
+                "viewPath": "leaveapplicationnsp.leaveapplicationmodule.view"
+            },
+            "routes": [
+                {
+                    "name": "RouteApplyLeaveView",
+                    "pattern": ":?query:",
+                    "target": [
+                        "TargetApplyLeaveView"
+                    ]
+                }
+            ],
+            "targets": {
+                "TargetApplyLeaveView": {
+                    "id": "ApplyLeaveView",
+                    "name": "ApplyLeaveView"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "leaveapplicationnsp.leaveapplicationmodule.view.App",
+            "type": "XML",
+            "id": "App",
+            "async": true
+        },
+        "flexBundle": false
+    }
+}

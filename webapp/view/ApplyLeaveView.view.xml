@@ -1,0 +1,49 @@
+<mvc:View
+    controllerName="leaveapplicationnsp.leaveapplicationmodule.controller.ApplyLeaveView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+
+    <VBox class="sapUiLargeMargin" width="400px" renderType="Bare">
+        
+        <Title text="Leave Application Form" level="H2" />
+
+        <Label text="Employee ID" />
+        <Input id="empId" />
+
+        <Label text="Employee Name" />
+        <Input id="empName" />
+
+        <Label text="Email" />
+        <Input id="empEmail" type="Email" />
+
+        <Label text="Leave Start Date" />
+        <DatePicker id="startDate" displayFormat="dd/MM/yyyy" valueFormat="yyyy-MM-dd" />
+
+        <Label text="Leave End Date" />
+        <DatePicker id="endDate" displayFormat="dd/MM/yyyy" valueFormat="yyyy-MM-dd" />
+
+        <Label text="Leave Type" />
+        <Select id="leaveType">
+            <core:Item key="Casual" text="Casual Leave"/>
+            <core:Item key="Sick" text="Sick Leave"/>
+            <core:Item key="Privilege" text="Earned / Privilege Leave"/>
+            <core:Item key="Maternity" text="Maternity Leave"/>
+            <core:Item key="Paternity" text="Paternity Leave"/>
+            <core:Item key="Bereavement" text="Bereavement Leave"/>
+            <core:Item key="Marriage" text="Marriage Leave"/>
+            <core:Item key="Sabbatical" text="Sabbatical Leave"/>
+            <core:Item key="CompOff" text="Compensatory Off (Comp-off)"/>
+            <core:Item key="LWP" text="Leave Without Pay (LWP)"/>
+        </Select>
+
+        <Label text="Reason for Leave" />
+        <TextArea id="reason" rows="3" />
+
+        <Label text="Total Leave Days" />
+        <Input id="totalDays" enabled="false" />
+
+        <Button text="Submit" type="Emphasized" press="onSubmit" />
+
+    </VBox>
+</mvc:View>
